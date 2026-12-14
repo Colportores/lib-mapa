@@ -64,4 +64,4 @@ Los mapas se dibujan con datos de © OpenStreetMap contributors (ODbL). Los avis
 
 ## Licencia
 
-Uso propio — todos los derechos reservados. Ver [LICENSE](./LICENSE).
+© 2026 Cristian Leonel Osorio. Todos los derechos reservados. Ver [LICENSE](./LICENSE).
